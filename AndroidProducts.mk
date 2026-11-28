@@ -1,2 +1,2 @@
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/device_5017O.mk
+    $(LOCAL_DIR)/omni_5017O.mk
