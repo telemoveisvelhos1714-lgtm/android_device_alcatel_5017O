@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-cd ~/cm12
+cd ~/twrp
 make clean
 source build/envsetup.sh
 lunch omni_5017O-eng
 mka recoveryimage
+#Thanks kirito96 for device tree.
