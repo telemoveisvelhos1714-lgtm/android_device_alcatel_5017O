@@ -2,5 +2,5 @@
 cd ~/cm12
 make clean
 source build/envsetup.sh
-lunch cm_5017O-eng
+lunch omni_5017O-eng
 mka recoveryimage
