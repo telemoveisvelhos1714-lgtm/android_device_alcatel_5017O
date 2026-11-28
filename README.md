@@ -21,3 +21,5 @@ Make a folder in /devices called alcatel. Copy the 5017O device tree in that /al
 Open the terminal and type sh cm12b to run the build script. 
 
 Enjoy.
+If you have your twrp folder named diferently you can fork it and rename cm12b line to your folder's name.
+Thanks kirito96 and other contributor for this device tree, and thanks for me to modify it.
