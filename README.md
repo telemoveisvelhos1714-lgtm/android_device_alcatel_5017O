@@ -1,20 +1,20 @@
 # android_device_alcatel_5017O
 
-Minimal device tree for building TWRP using CM12.1 sources.
+Minimal device tree for building TWRP using Omni-twrp sources.
 
 # Build
 
 Initializing repo
 
-        repo init -u git://github.com/CyanogenMod/android.git -b cm-12.1
+        repo init -u https://github.com/minimal-manifest-twrp/platform_manifest_twrp_omni.git -b twrp-7.1
     
         repo sync
 
-Or download the compressed CM12.1 source from here: http://forum.xda-developers.com/android/software/sources-android-sources-highly-t3231109
+Or download source code zip from here: https://github.com/minimal-manifest-twrp/platform_manifest_twrp_omni
 
 Cloning device tree
     
-        git clone https://github.com/kirito96/android_device_alcatel_5017O 5017O
+        git clone https://github.com/telemoveisvelhos1714-lgtm/android_device_alcatel_5017O -b master
     
 Make a folder in /devices called alcatel. Copy the 5017O device tree in that /alcatel folder.
 
