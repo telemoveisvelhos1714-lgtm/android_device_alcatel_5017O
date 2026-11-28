@@ -12,7 +12,7 @@ $(call inherit-product, device/alcatel/5017O/device_5017O.mk)
 
 ## Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := 5017O
-PRODUCT_NAME := cm_5017O
+PRODUCT_NAME := omni_5017O
 PRODUCT_BRAND := alcatel
 PRODUCT_MODEL := 5017O
 PRODUCT_MANUFACTURER := alcatel
