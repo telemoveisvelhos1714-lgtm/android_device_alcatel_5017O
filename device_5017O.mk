@@ -1,8 +1,5 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/languages_full.mk)
 
-# The gps config appropriate for this device
-$(call inherit-product, device/common/gps/gps_us_supl.mk)
-
 $(call inherit-product-if-exists, vendor/alcatel/5017O/5017O-vendor.mk)
 
 DEVICE_PACKAGE_OVERLAYS += device/alcatel/5017O/overlay
