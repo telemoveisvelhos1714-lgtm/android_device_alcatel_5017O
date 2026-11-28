@@ -20,5 +20,6 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, build/target/product/full.mk)
 
 PRODUCT_BUILD_PROP_OVERRIDES += BUILD_UTC_DATE=0
-PRODUCT_NAME := full_5017O
+PRODUCT_NAME := omni_5017O
+#PRODUCT_BUILDER := RandomGuy-12303
 PRODUCT_DEVICE := 5017O
